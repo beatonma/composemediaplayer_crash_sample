@@ -1,0 +1,28 @@
+[versions]
+jetbrains-compose = "1.12.0"
+kotlin = "2.4.10"
+kdroidfilter-composemediaplayer = "0.11.4"
+
+#noinspection UnusedVersionCatalogEntry
+skiko = "0.150.1" # Used dynamically in app/build.gradle.kts
+
+
+[plugins]
+compose = { id = "org.jetbrains.compose", version.ref = "jetbrains-compose" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+
+
+[libraries]
+kdroidfilter-composeMediaPlayer-video = { module = "io.github.kdroidfilter:composemediaplayer", version.ref = "kdroidfilter-composemediaplayer" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "jetbrains-compose" }
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "jetbrains-compose" }
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "jetbrains-compose" }
+
+
+[bundles]
+compose-core = [
+    "compose-foundation",
+    "compose-runtime",
+    "compose-ui",
+]
